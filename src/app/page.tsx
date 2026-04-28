@@ -89,7 +89,7 @@ export default function Home() {
             </div>
             <div>
               <h1 className="text-xl font-bold tracking-tight bg-gradient-to-r from-emerald-500 via-cyan-500 to-amber-500 bg-clip-text text-transparent">
-                Nuclear Decay Simulator
+                Yarim yemirilish modeli
               </h1>
               <p className="text-xs text-muted-foreground">
                 Probabilistic Radioactive Decay & Half-Life Visualization
@@ -119,6 +119,12 @@ export default function Home() {
             </Button>
           </div>
         </div>
+        {/* Navbar */}
+        <nav className="border-t border-border/30">
+          <div className="max-w-[1600px] mx-auto px-4 py-2">
+            <span className="text-sm font-medium text-muted-foreground">9-03 Murzohamidov Bahromjon</span>
+          </div>
+        </nav>
       </header>
 
       {/* Main Content */}
