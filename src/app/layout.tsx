@@ -15,13 +15,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nuclear Decay Simulator — Radioactive Decay & Half-Life",
+  title: "Yarim yemirilish modeli",
   description: "Advanced probabilistic radioactive decay simulator with real-time visualization, half-life detection, and theoretical comparison.",
   keywords: ["radioactive decay", "half-life", "nuclear physics", "simulation", "probabilistic model"],
   authors: [{ name: "Nuclear Decay Simulator" }],
-  icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
-  },
 };
 
 export default function RootLayout({
